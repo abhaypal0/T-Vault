@@ -1,0 +1,127 @@
+:root {
+    --primary-purple: #531AC7;
+    --teacher-purple: #2E1A94;
+    --student-teal: #E0F2F1;
+    --text-black: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.mobile-container {
+    width: 375px;
+    height: 812px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.brand-t {
+    color: var(--primary-purple);
+}
+
+.nav-icons {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.icon-home { margin-right: 15px; }
+
+/* Selection Area */
+.title {
+    font-size: 22px;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.roles-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+}
+
+.role-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+/* Avatar Placeholders (Simulating your characters) */
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.teacher-bg { background-color: var(--teacher-purple); }
+.student-bg { background-color: var(--student-teal); }
+
+/* Buttons */
+
+
+.btn-outline {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 14px;
+    cursor: pointer;
+}
+.btn-outline:hover{
+    background-color: #000000;
+    color: white;
+}
+
+/* Footer */
+.footer-nav {
+    margin-top: auto;
+    display: flex;
+    justify-content: flex-end;
+    padding-bottom: 20px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.arrow { margin-right: 5px; }

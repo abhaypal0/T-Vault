@@ -1,0 +1,129 @@
+:root {
+    --primary-purple: #531AC7;
+    --search-bg: #F3F0FF;
+    --avatar-gray: #D9D9D9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.mobile-container {
+    width: 375px;
+    height: 812px;
+    background: #ffffff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative; /* Necessary for FAB positioning */
+    overflow-y: auto;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.logo { font-size: 24px; font-weight: 800; }
+.brand-t { color: var(--primary-purple); }
+.nav-icons .icon { font-size: 20px; margin-left: 10px; cursor: pointer; }
+
+/* Search Bar */
+.search-container {
+    margin-bottom: 30px;
+}
+
+.search-box {
+    background-color: var(--search-bg);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 0 10px;
+    font-size: 14px;
+}
+
+.search-icon-left, .search-icon-right {
+    color: #666;
+    font-size: 18px;
+}
+
+/* Classroom Section */
+.section-title {
+    font-size: 22px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.classroom-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.class-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.class-item a{
+   text-decoration: none;
+}
+
+.class-item a:hover{
+    
+    background-color: #ccc;
+    
+}
+
+.class-avatar {
+    width: 45px;
+    height: 45px;
+    background-color: var(--avatar-gray);
+    border-radius: 50%;
+}
+
+.class-info {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Floating Action Button (FAB) */
+.fab-add {
+    position: absolute;
+    bottom: 150px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background-color: var(--primary-purple);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(83, 26, 199, 0.4);
+    cursor: pointer;
+}

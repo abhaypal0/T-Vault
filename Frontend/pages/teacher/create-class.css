@@ -1,0 +1,103 @@
+:root {
+    --primary-purple: #531AC7;
+    --border-gray: #CCCCCC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif;
+}
+
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.mobile-container {
+    width: 375px;
+    height: 812px;
+    background: #ffffff;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.brand-t { color: var(--primary-purple); font-weight: 800; font-size: 24px; }
+.nav-icons { font-size: 20px; }
+.icon { margin-left: 10px; cursor: pointer; }
+
+/* Title & Spinner */
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.form-title { font-size: 24px; font-weight: 500; }
+
+.spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid #E0E0E0;
+    border-top: 3px solid var(--primary-purple);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Form Inputs */
+.input-field { margin-bottom: 15px; }
+.input-field label { display: block; font-size: 13px; margin-bottom: 5px; }
+.input-field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-gray);
+    border-radius: 6px;
+}
+
+/* Add Students Action Row */
+.section-subtitle { font-size: 13px; font-weight: 600; margin: 20px 0 15px; }
+
+.action-row {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.action-item {
+    text-align: center;
+    cursor: pointer;
+}
+
+.action-item .icon { font-size: 28px; margin-bottom: 5px; }
+.action-item span { display: block; font-size: 11px; color: #333; }
+
+/* Submit Button */
+.btn-done {
+    width: 100%;
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}

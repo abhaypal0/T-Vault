@@ -1,0 +1,115 @@
+:root {
+    --primary-purple: #531AC7;
+    --text-black: #000000;
+    --border-gray: #CCCCCC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif;
+}
+
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.mobile-container {
+    width: 375px;
+    height: 812px;
+    background: #ffffff;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.logo { font-size: 24px; font-weight: 800; }
+.brand-t { color: var(--primary-purple); }
+.nav-icons { font-size: 20px; color: #333; }
+.icon-home { margin-right: 15px; cursor: pointer; }
+
+/* Form Styling */
+.form-title {
+    font-size: 26px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.input-field {
+    margin-bottom: 18px;
+}
+
+.input-field label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.input-field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-gray);
+    border-radius: 6px;
+    outline: none;
+}
+
+/* Scan Section */
+.scan-label {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.scan-options {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+}
+
+.scan-box {
+    text-align: center;
+    color: var(--primary-purple);
+    cursor: pointer;
+}
+
+.scan-box span {
+    display: block;
+    font-size: 11px;
+    margin-top: 5px;
+    color: #333;
+}
+
+.icon-camera, .icon-upload {
+    font-size: 35px;
+}
+
+/* Submit Button */
+.btn-submit {
+    width: 100%;
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #4314a3;
+}

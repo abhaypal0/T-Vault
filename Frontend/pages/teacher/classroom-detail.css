@@ -1,0 +1,118 @@
+:root {
+    --primary-purple: #531AC7;
+    --card-shadow: rgba(83, 26, 199, 0.2);
+    --item-shadow: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif;
+}
+
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.mobile-container {
+    width: 375px;
+    height: 812px;
+    background: #ffffff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.brand-t { color: var(--primary-purple); font-weight: 800; font-size: 24px; }
+.nav-icons { font-size: 20px; }
+.icon { margin-left: 10px; cursor: pointer; }
+
+.class-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.avatar-circle {
+    width: 45px;
+    height: 45px;
+    background: #D9D9D9;
+    border-radius: 50%;
+}
+
+.class-name { font-weight: 500; font-size: 14px; }
+
+/* Announcement Card */
+.announcement-card {
+    border: 1.5px solid var(--primary-purple);
+    border-radius: 20px;
+    padding: 15px;
+    min-height: 100px;
+    box-shadow: 0 8px 20px var(--card-shadow);
+    margin-bottom: 40px;
+}
+
+.card-title {
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background: var(--primary-purple);
+    border-radius: 50%;
+}
+
+.card-content {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #000;
+}
+
+/* 3x3 Grid System */
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.grid-item {
+    aspect-ratio: 1 / 1;
+    border: 1.5px solid var(--primary-purple);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px var(--item-shadow);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.grid-item:hover { transform: translateY(-3px); }
+
+.item-icon { font-size: 24px; margin-bottom: 8px; }
+
+.item-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-align: center;
+}

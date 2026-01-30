@@ -1,0 +1,140 @@
+/* Variables for easy updates */
+:root {
+    --primary-purple: #531AC7;
+    --text-dark: #000000;
+    --text-gray: #666666;
+    --border-color: #E0E0E0;
+    --card-border: #7B42F6; /* Brighter purple for the card stroke */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', sans-serif; /* Ensure this font is available */
+}
+
+body {
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 375px; /* Mobile Viewport Width */
+    background: #fff;
+    height: 812px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    position: relative;
+}
+
+/* Logo Styling */
+.logo-area {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+.brand-t {
+    color: var(--primary-purple);
+}
+
+/* The Login Card Container */
+.login-card {
+    border: 2px solid var(--card-border);
+    border-radius: 35px;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-header h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.card-header p {
+    font-size: 13px;
+    color: var(--text-gray);
+    margin-bottom: 30px;
+}
+
+/* Form Styling */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+}
+
+/* Action Rows */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.btn-login {
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.forgot-link {
+    color: #9061F9;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.divider {
+    text-align: center;
+    margin: 25px 0;
+    position: relative;
+}
+
+.divider span {
+    background: #fff;
+    padding: 0 10px;
+    font-size: 12px;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-signup {
+    width: 100%;
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
